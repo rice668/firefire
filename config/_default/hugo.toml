@@ -1,0 +1,40 @@
+# -- 站点配置 --
+theme = "blowfish"
+baseURL = "https://rice668.github.io/firefire/"
+defaultContentLanguage = "zh-cn"
+
+enableRobotsTXT = true
+summaryLength = 15
+
+buildDrafts = false
+buildFuture = false
+
+enableEmoji = true
+
+# 启用 Git 信息，自动获取文件最后修改时间
+enableGitInfo = true
+
+# 配置日期获取顺序
+[frontmatter]
+  date = ["date", "publishDate", "lastmod"]
+  lastmod = [":git", "lastmod", "date", "publishDate"]
+  publishDate = ["publishDate", "date"]
+  expiryDate = ["expiryDate"]
+
+[pagination]
+  pagerSize = 20
+
+[imaging]
+  anchor = 'Center'
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[sitemap]
+  changefreq = 'daily'
+  filename = 'sitemap.xml'
+  priority = 0.5
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]

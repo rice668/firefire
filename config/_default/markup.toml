@@ -1,0 +1,12 @@
+# -- Markup 配置 --
+[goldmark]
+  [goldmark.renderer]
+    unsafe = true
+
+[highlight]
+  noClasses = false
+
+[tableOfContents]
+  endLevel = 4
+  ordered = false
+  startLevel = 2

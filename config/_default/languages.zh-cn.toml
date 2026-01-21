@@ -1,0 +1,18 @@
+disabled = false
+languageCode = "zh-CN"
+languageName = "简体中文"
+weight = 1
+title = "火火的相册"
+
+[params]
+  displayName = "中文"
+  isoCode = "zh-cn"
+  rtl = false
+  dateFormat = "2006年01月02日"
+  description = "火火的成长记录"
+  copyright = "火火的相册 - 保留所有权利"
+
+[params.author]
+  name = "火火"
+  headline = "记录成长的点滴"
+  bio = "火火的精彩瞬间"

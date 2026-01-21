@@ -1,0 +1,11 @@
+# -- 导航菜单配置 --
+[[main]]
+  name = "相册"
+  pageRef = "gallery"
+  weight = 10
+
+[[main]]
+  identifier = "search"
+  weight = 99
+  [main.params]
+    action = "search"
